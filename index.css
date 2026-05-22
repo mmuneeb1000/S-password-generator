@@ -1,0 +1,88 @@
+body {
+  display: block;
+  margin: 50px auto;
+  width: 650px;
+  background-color: #1c1c1c;
+  font-family: "Karla", sans-serif;
+}
+
+.container {
+  color: white;
+  background-color: #1f2937;
+  padding: 50px;
+  width: 550px;
+  height: 550px;
+}
+
+.output-area {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 30px;
+  padding-top: 30px;
+  border-top: 1px solid #2f3e53;
+}
+
+#main-heading {
+  font-size: 40px;
+  font-weight: 800;
+  color: white;
+}
+#emphasis-line {
+  color: #4adf86;
+}
+
+#highlight {
+  /* text-xl/leading-7/font-normal */
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 28px;
+  /* identical to box height, or 140% */
+
+  /* Medium grey */
+  color: #d5d4d8;
+
+  text-shadow:
+    0px 4px 4px rgba(0, 0, 0, 0.25),
+    0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+#generate {
+  /* Button */
+
+  /* Auto layout */
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 9px 17px 9px 15px;
+  gap: 12px;
+  border: none;
+  color: white;
+  background: #10b981;
+  font-size: 16px;
+  /* shadow/sm */
+  box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.05);
+  border-radius: 6px;
+}
+
+#input-field-1,
+#input-field-2 {
+  background: #273549;
+  border-radius: 6px;
+  border: none;
+  width: 211px;
+  height: 39px;
+  /* Text */
+
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 32px;
+  /* identical to box height, or 200% */
+  text-align: center;
+
+  color: #55f991;
+}
